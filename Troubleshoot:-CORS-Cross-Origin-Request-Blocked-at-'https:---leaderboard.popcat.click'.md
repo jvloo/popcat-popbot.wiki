@@ -1,4 +1,4 @@
-## Troubleshoot Guide
+## Resolve Problem
 
 It doesn't matter if it's present on the "leaderboard.popcat.click", which is used for loading the leaderboard scores.
 This is not related to the click API "stats.popcat.click" and would not stop you from sending clicks to PopCat.
