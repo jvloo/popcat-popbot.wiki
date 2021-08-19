@@ -18,6 +18,10 @@ In order to check whether your API request (clicks) is accepted:
 - If the status column shows "200" or "201", this means you API request is accepted.
 - Other than those two values, indicates a rejected request (whole line present as red text).
 
+> *TIPS:* You may use the network search bar to filter out only relevant API requests. Just type "pop_count" as the keyword.
+>
+> ![filter API request](https://user-images.githubusercontent.com/54534702/130141591-f63cc68d-5d2f-4e81-bc4c-97155192d14d.png)
+
 ## What Happen If API Request Rejected?
 
 You may check for other [troubleshoot guide](https://github.com/jvloo/popcat-popbot/wiki) or [create an issue](https://github.com/jvloo/popcat-popbot/issues/new) to seek for my help.
