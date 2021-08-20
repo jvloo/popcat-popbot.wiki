@@ -16,8 +16,14 @@
 
 ## 5: Wait for the magic to happen..
 
+> **💡TIPS: You can keep the app running in the background and use your phone for other purpose.**
+
 <img src="https://user-images.githubusercontent.com/54534702/130268625-7033b973-2274-4472-bd06-5e661a1211cb.jpeg" width="300">
 
 ---
 
-> *TIPS:* You can keep the app running in the background and use your phone for other purpose.
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>. You must give appropriate credit, provide a link to the original GitHub repository, and indicate if changes were made.
+
+Please includes the line below in your redistributed and/or modified content:
+
+> Original author: Xavier Loo (https://github.com/jvloo/popcat-popbot)
