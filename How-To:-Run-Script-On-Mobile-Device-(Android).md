@@ -18,4 +18,6 @@
 
 <img src="https://user-images.githubusercontent.com/54534702/130268625-7033b973-2274-4472-bd06-5e661a1211cb.jpeg" width="300">
 
+---
+
 > *TIPS:* You can keep the app running in the background and use your phone for other purpose.
