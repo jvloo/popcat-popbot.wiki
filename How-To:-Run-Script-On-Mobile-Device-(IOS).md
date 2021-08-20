@@ -1,0 +1,1 @@
+Follow the tutorial at https://www.lifewire.com/activate-the-debug-console-in-safari-445798
